@@ -1,7 +1,5 @@
-# Hi, I'm Guanrui Hong
+# Hi,
 
-I hold an MSc in Political Science (Welfare Policies and Management) from Lund University and previously worked as a research intern at the Quality of Government (QoG) Institute, University of Gothenburg.
+I am Guanrui Hong (@hgr32). My research interests lie in welfare politics, digital governance, and social inequality. I use quantitative methods, particularly panel data analysis, causal inference, and computational text analysis, to study how technological and institutional change shapes social protection.
 
-My research interests lie in welfare politics, digital governance and social inequality. I use quantitative methods to study how institutions and policy changes shape access to social protection.
-
-My [master's thesis project](https://github.com/hgr32/welfare-automation-sweden) examines automated decision-making and social assistance in Swedish municipalities.
+I hold an MSc in Political Science (Welfare Policies and Management) from Lund University and dual bachelor's degrees in Public Administration and Law. I previously worked at the Quality of Government (QoG) Institute, University of Gothenburg, and am currently a research assistant at Shanghai Jiao Tong University.
